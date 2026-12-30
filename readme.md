@@ -7,6 +7,12 @@
 **1+ year of professional experience** building and maintaining business applications used in **large-scale enterprise environments and international organizations**.
 
 <p>
+  <a href="https://github.com/TopalliAlesjo/TopalliAlesjo/blob/main/readme.it.md">
+    <img src="https://img.shields.io/badge/Leggi_in-italiano-2f6fed?style=for-the-badge" alt="Leggi in italiano" />
+  </a>
+</p>
+
+<p>
   <a href="https://it.linkedin.com/in/alesjo-topalli-4857a3318">
     <img src="https://img.shields.io/badge/LinkedIn-Alesjo%20Topalli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
